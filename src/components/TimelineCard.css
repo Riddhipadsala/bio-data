@@ -1,0 +1,49 @@
+.timeline-card .timeline-list {
+  display: grid;
+  gap: 18px;
+}
+
+.timeline-card .timeline-item {
+  position: relative;
+  padding: 18px 0 16px 22px;
+  border-left: 2px solid rgba(37, 99, 235, 0.12);
+}
+
+.timeline-card .timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -9px;
+  top: 20px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #60a5fa 100%);
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.16);
+}
+
+.timeline-card .timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.timeline-title strong {
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.timeline-title span {
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.timeline-item p {
+  margin: 10px 0 0;
+  color: #475569;
+  line-height: 1.75;
+}

@@ -1,0 +1,15 @@
+.info-card {
+  position: relative;
+}
+
+.info-card .info-row {
+  gap: 8px;
+}
+
+.info-card .card-head h2 {
+  font-size: 1.45rem;
+}
+
+.info-card .card-head p {
+  color: #64748b;
+}
