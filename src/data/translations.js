@@ -38,9 +38,9 @@ export const translations = {
       { label: 'State', value: 'Gujarat' },
     ],
     gu: [
-      { label: 'પિતા', value: 'હસમુખભાઈ ભવનભાઈ પડસાલા' },
-      { label: 'માતા', value: 'શિલ્પાબેન હસમુખભાઈ પડસાલા' },
-      { label: 'બહેન', value: 'રિધ્ધી હસમુખભાઈ પડસાલા' },
+      { label: 'પિતા', value: 'હસમુખભાઈ ભવાનભાઈ પડસાળા' },
+      { label: 'માતા', value: 'શિલ્પાબેન હસમુખભાઈ પડસાળા' },
+      { label: 'બહેન', value: 'રિધ્ધી હસમુખભાઈ પડસાળા' },
       { label: 'ગામ', value: 'ધરાઈ' },
       { label: 'જિલ્લો', value: 'ભાવનગર' },
       { label: 'તાલુકો', value: 'મહુવા' },
