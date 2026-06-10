@@ -3,8 +3,8 @@ const biodata = {
     name: 'Umang Padsala',
     location: '26, Ambe Villa,Near Bansari Resort, vav road,Pasodra, surat',
     email: 'umang.padsala@example.com',
-    phone: '+91 98765 43210',
-    whatsapp: '+91 98765 43210',
+    phone: '+91 80003 35134',
+    whatsapp: '+91 80003 35134',
     linkedin: 'linkedin.com/in/umangpadsala',
   },
   personalDetails: [
@@ -19,6 +19,9 @@ const biodata = {
     { label: 'Father', value: 'Hasmukhbhai Bhavanbhai Padsala' },
     { label: 'Mother', value: 'Shilpaben Hasmukhbhai Padsala' },
     { label: 'Sister', value: 'Riddhi Hasmukhbhai Padsala' },
+    { label: 'Village', value: 'Dharai' },
+    { label: 'District', value: 'Bhavnagar' },
+    { label: 'Taluka', value: 'Mahuva' },
   ],
   educationDetails: [
     {
@@ -53,10 +56,10 @@ const biodata = {
   ],
 
   gallery: [
-    { title: 'kurta', image: '/IMG_20230505_104011.jpg.jpeg' },
-    { title: 'Family', image: '5E2A9488.JPG.jpeg' },
-    { title: 'Culture', image: '5E2A9485.JPG.jpeg' },
-    { title: 'Blazer', image: 'IMG_20231211_164634_842.jpg.jpeg' },
+    { image: '/IMG_20230505_104011.jpg.jpeg' },
+    { image: '5E2A9488.JPG.jpeg' },
+    { image: '5E2A9485.JPG.jpeg' },
+    { image: 'IMG_20231211_164634_842.jpg.jpeg' },
   ],
 }
 

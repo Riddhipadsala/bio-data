@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import AOS from 'aos'
 import Hero from './components/Hero'
 import InfoCard from './components/InfoCard'
@@ -6,10 +6,13 @@ import TimelineCard from './components/TimelineCard'
 import SkillsSection from './components/SkillsSection'
 import GallerySection from './components/GallerySection'
 import biodata from './data/biodata'
+import { translations } from './data/translations'
 import './App.css'
 import 'aos/dist/aos.css'
 
 function App() {
+  const [language, setLanguage] = useState('en')
+
   useEffect(() => {
     AOS.init({ duration: 900, once: true, easing: 'ease-out-cubic' })
   }, [])
@@ -28,41 +31,39 @@ function App() {
 
   return (
     <div className="app-shell">
-      <Hero hero={hero} />
+      <Hero hero={biodata.hero} heroTranslations={translations.hero} language={language} onLanguageChange={setLanguage} />
 
       <main className="page-content">
         <div className="content-column">
           <InfoCard
-            title="Personal Details"
-            subtitle="Fast facts about me"
-            items={personalDetails}
+            title={translations.sectionTitles[language].personalDetails}
+            subtitle={translations.sectionTitles[language].personalDetailsSubtitle}
+            items={translations.personalDetails[language]}
           />
           
           <InfoCard
-            title="Maternal Details"
-            subtitle="mosar's information"
-            items={professionalInfo}
+            title={translations.sectionTitles[language].familyDetails}
+            subtitle={translations.sectionTitles[language].familyDetailsSubtitle}
+            items={translations.familyDetails[language]}
+          />
+          
+          <InfoCard
+            title={translations.sectionTitles[language].maternalDetails}
+            subtitle={translations.sectionTitles[language].maternalDetailsSubtitle}
+            items={translations.professionalInfo[language]}
           />
           <TimelineCard
-            title="Education Details"
-            subtitle="Academic milestones"
-            entries={educationDetails}
+            title={translations.sectionTitles[language].educationDetails}
+            subtitle={translations.sectionTitles[language].educationDetailsSubtitle}
+            entries={translations.educationDetails[language]}
+            language={language}
           />
          
         </div>
 
         <div className="content-column">
-        <InfoCard
-            title="Family Details"
-            subtitle="Close family background"
-            items={familyDetails}
-          />
-          <InfoCard
-            title="Academic & Address Information"
-            items={addressInfo}
-          />
-          <GallerySection images={gallery} />
-          <SkillsSection skills={skills} />
+          <GallerySection images={biodata.gallery} language={language} />
+          <SkillsSection skills={translations.skills[language]} language={language} />
         </div>
       </main>
 

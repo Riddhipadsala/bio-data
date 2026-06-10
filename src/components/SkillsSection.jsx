@@ -1,13 +1,16 @@
 import { motion } from 'framer-motion'
 import './SkillsSection.css'
 
-const SkillsSection = ({ skills }) => {
+const SkillsSection = ({ skills, language = 'en' }) => {
+  const skillsLabel = language === 'en' ? 'Skills' : 'કુશળતા'
+  const skillsSubtitle = language === 'en' ? 'Progress bars show strengths' : 'પ્રગતિ બાર શક્તિ દર્શાવે છે'
+
   return (
     <article className="skills-card glass-card" data-aos="fade-up">
       <div className="card-head">
         <div>
-          <h2>Skills</h2>
-          <p>Progress bars show strengths</p>
+          <h2>{skillsLabel}</h2>
+          <p>{skillsSubtitle}</p>
         </div>
       </div>
 
