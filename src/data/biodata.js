@@ -36,7 +36,7 @@ const biodata = {
     { label: '', value: 'Dilipbhai LaluBhai Gajera' },
     { label: 'Village', value: 'Shantinagar' },
     { label: 'District', value: 'Bhavnagar' },
-    { label: 'Taluka', value: 'Mahuva' },
+    { label: 'Taluka', value: 'jesar' },
   ],
   skills: [
     { name: 'Communication', level: 92 },
