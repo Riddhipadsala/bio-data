@@ -69,14 +69,14 @@ export const translations = {
       { label: '', value: 'Dilipbhai LaluBhai Gajera' },
       { label: 'Village', value: 'Shantinagar' },
       { label: 'District', value: 'Bhavnagar' },
-      { label: 'Taluka', value: 'Mahuva' },
+      { label: 'Taluka', value: 'Jesar' },
     ],
     gu: [
       { label: '', value: 'અલ્પેશભાઈ લાલુભાઈ ગજેરા' },
       { label: '', value: 'દિલીપભાઈ લાલુભાઈ ગજેરા' },
       { label: 'ગામ', value: 'શાંતિનગર' },
       { label: 'જિલ્લો', value: 'ભાવનગર' },
-      { label: 'તાલુકો', value: 'મહુવા' },
+      { label: 'તાલુકો', value: 'જેસર' },
     ]
   },
   skills: {
@@ -118,7 +118,7 @@ export const translations = {
       maternalDetails: 'Maternal Details',
       maternalDetailsSubtitle: "mosar's information",
       educationDetails: 'Education Details',
-      educationDetailsSubtitle: 'Academic milestones',
+      educationDetailsSubtitle: '2021',
       addressInfo: 'Academic & Address Information',
     },
     gu: {
