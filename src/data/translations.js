@@ -118,7 +118,7 @@ export const translations = {
       maternalDetails: 'Maternal Details',
       maternalDetailsSubtitle: "mosar's information",
       educationDetails: 'Education Details',
-      educationDetailsSubtitle: 'Academic milestones',
+      educationDetailsSubtitle: '2021',
       addressInfo: 'Academic & Address Information',
     },
     gu: {
